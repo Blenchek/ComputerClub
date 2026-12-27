@@ -310,7 +310,8 @@ namespace ComputerClub
         Console.WriteLine("-—————————————");
         Console.WriteLine($"Свободных компьютеров: {freeComputers}");
         Console.WriteLine($"Занятых компьютеров: {occupiedComputers}");
-
+            double occupancyRate = (double)occupiedComputers / computers.Length * 100;
+            Console.WriteLine($"Загрузка зала: {occupancyRate:F1}%");
         Console.WriteLine();
 
 
