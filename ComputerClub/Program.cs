@@ -126,9 +126,9 @@ namespace ComputerClub
                     return;
                 }
 
-                if (number < 1 || number > 5)
+                if (number < 1 || number > computers.Length)
                 {
-                    Console.WriteLine("\nОшибка! Номер должен быть от 1 до 5.");
+                    Console.WriteLine($"\nОшибка! Номер должен быть от 1 до {computers.Length}.");
                     Console.ReadKey();
                     continue;
                 }
