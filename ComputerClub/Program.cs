@@ -15,6 +15,8 @@ namespace ComputerClub
         static int completedSessions = 0;
 
         static long totalRevenue = 0;
+        const int MinutesPerBlock = 15;
+        const int PricePerBlock = 30;
 
         static void Main(string[] args)
         {
@@ -328,7 +330,7 @@ namespace ComputerClub
 
         static long CalculatePayment(int minutes)
         {
-            return ((long)minutes + 14) / 15 * 30;
+            return ((long)minutes + MinutesPerBlock - 1) / MinutesPerBlock * PricePerBlock;
         }
     }
 }
