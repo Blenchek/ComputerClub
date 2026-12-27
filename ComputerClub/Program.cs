@@ -252,7 +252,7 @@ namespace ComputerClub
                     continue;
                 }
 
-                long payment = ((long)minutes + 14) / 15 * 30;
+                long payment = CalculatePayment(minutes);
 
                 totalRevenue += payment;
                 completedSessions++;
@@ -323,6 +323,11 @@ namespace ComputerClub
         Console.WriteLine("========================================");
         Console.WriteLine("Нажмите любую клавишу для возврата...");
         Console.ReadKey();
+        }
+
+        static long CalculatePayment(int minutes)
+        {
+            return ((long)minutes + 14) / 15 * 30;
         }
     }
 }
